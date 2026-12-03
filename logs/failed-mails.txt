@@ -1,0 +1,1 @@
+2026-12-03 12:21:17 | gokulrsa5@gmail.com | UnknownHostException: smtp.gmail.com
